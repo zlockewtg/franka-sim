@@ -1,0 +1,10 @@
+dm_env
+mujoco==2.3.7
+gym >= 0.26
+gymnasium
+dm-robotics-transformations==0.9.0
+imageio[ffmpeg]
+lxml
+numpy==1.26.4
+jax==0.5.3
+
